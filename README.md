@@ -4,7 +4,7 @@ Repositório coletivo do grupo para a AV3 de Padrões de Projeto.
 Repositório do grupo: https://github.com/Marcelanasci12/mediclinic-padroes-comportamentais
 Projeto-base do professor: https://github.com/viniciusjlc/projeto-padroes-comportamentais
 
-**Grupo:** _(nome/número do grupo)_
+**Grupo:** Rosavim
 
 ## Divisão de responsabilidades
 
