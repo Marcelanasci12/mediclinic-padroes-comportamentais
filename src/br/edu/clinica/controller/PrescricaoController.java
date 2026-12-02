@@ -9,7 +9,7 @@ public class PrescricaoController {
     private final PrescricaoService prescricaoService = new PrescricaoService();
 
     public void interpretarPrescricao(){
-        // PADRÃO INTERPRETER — Padrão atribuído a: Gabriel Barros | Implementação: Marcela Lima
+        // PADRÃO INTERPRETER — Padrão atribuído a: Gabriel Barros
         view.titulo("Interpreter — Prescrição");
         prescricaoService.interpretar(new Prescricao("1cp 8/8h por 5d"));
         prescricaoService.interpretar(new Prescricao("10ml 12/12h por 7d"));

@@ -9,7 +9,7 @@ import br.edu.clinica.template.RelatorioPrescricao;
 import br.edu.clinica.template.RelatorioTemplate;
 
 /**
- * PADRÃO TEMPLATE METHOD — Padrão atribuído a: Pedro Rosa | Implementação: Marcela Lima
+ * PADRÃO TEMPLATE METHOD — Padrão atribuído a: Pedro Rosa
  *
  * O service não monta mais o texto: escolhe o relatório concreto e chama gerar(),
  * o método-template que garante a mesma estrutura para todos.

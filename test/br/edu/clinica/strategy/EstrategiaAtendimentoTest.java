@@ -7,7 +7,7 @@ import static br.edu.clinica.util.MiniTeste.*;
 
 /**
  * Testes do PADRÃO STRATEGY.
- * Padrão atribuído a: Raul Crespo | Implementação: Marcela Lima
+ * Padrão atribuído a: Raul Crespo
  */
 public class EstrategiaAtendimentoTest {
 

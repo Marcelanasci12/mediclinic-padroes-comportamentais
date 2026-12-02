@@ -12,7 +12,7 @@ import static br.edu.clinica.util.MiniTeste.*;
 
 /**
  * Testes do PADRÃO TEMPLATE METHOD.
- * Padrão atribuído a: Pedro Rosa | Implementação: Marcela Lima
+ * Padrão atribuído a: Pedro Rosa
  */
 public class RelatorioTemplateTest {
 

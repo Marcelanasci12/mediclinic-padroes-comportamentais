@@ -2,7 +2,7 @@ package br.edu.clinica.interpreter;
 
 /**
  * PADRÃO INTERPRETER — monta a árvore de expressões a partir do texto.
- * Padrão atribuído a: Gabriel Barros | Implementação: Marcela Lima
+ * Padrão atribuído a: Gabriel Barros
  *
  * "1cp 8/8h por 5d"  =>  PrescricaoExpressao(
  *                           DoseExpressao("1cp"),

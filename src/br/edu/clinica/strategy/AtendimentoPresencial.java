@@ -4,7 +4,7 @@ import br.edu.clinica.model.Paciente;
 
 /**
  * PADRÃO STRATEGY — estratégia concreta: atendimento presencial.
- * Padrão atribuído a: Raul Crespo | Implementação: Marcela Lima
+ * Padrão atribuído a: Raul Crespo
  */
 public class AtendimentoPresencial implements EstrategiaAtendimento {
 

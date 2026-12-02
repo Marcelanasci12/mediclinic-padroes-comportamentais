@@ -6,7 +6,7 @@ import br.edu.clinica.interpreter.PrescricaoInvalidaException;
 import br.edu.clinica.model.Prescricao;
 
 /**
- * PADRÃO INTERPRETER — Padrão atribuído a: Gabriel Barros | Implementação: Marcela Lima
+ * PADRÃO INTERPRETER — Padrão atribuído a: Gabriel Barros
  *
  * Antes só imprimia o texto. Agora usa o ParserPrescricao para montar a árvore
  * de expressões e obter dose, intervalo, duração e total de unidades.

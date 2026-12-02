@@ -2,7 +2,7 @@ package br.edu.clinica.interpreter;
 
 /**
  * PADRÃO INTERPRETER — Contexto.
- * Padrão atribuído a: Gabriel Barros | Implementação: Marcela Lima
+ * Padrão atribuído a: Gabriel Barros
  *
  * Guarda o resultado da interpretação. Cada expressão preenche a sua parte.
  */

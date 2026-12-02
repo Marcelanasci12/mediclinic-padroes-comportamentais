@@ -20,7 +20,7 @@ public class RelatorioController {
     private final VisitaService visitaService = new VisitaService();
 
     public void gerarRelatorio(){
-        // PADRÃO TEMPLATE METHOD — Padrão atribuído a: Pedro Rosa | Implementação: Marcela Lima
+        // PADRÃO TEMPLATE METHOD — Padrão atribuído a: Pedro Rosa
         view.titulo("Template Method — Relatórios");
         var paciente = new Paciente("Helena", "666");
         var medico = new Medico("Carlos", "CRM-1234", "Clínico");

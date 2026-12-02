@@ -6,7 +6,7 @@ import br.edu.clinica.strategy.EstrategiaAtendimento;
 
 /**
  * PADRÃO STRATEGY — Context.
- * Padrão atribuído a: Raul Crespo | Implementação: Marcela Lima
+ * Padrão atribuído a: Raul Crespo
  *
  * Antes havia um método por modalidade (atenderPresencial, atenderTelemedicina,
  * atenderEmergencia). Agora o service guarda uma estratégia e delega a ela;

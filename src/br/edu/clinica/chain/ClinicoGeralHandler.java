@@ -2,7 +2,7 @@ package br.edu.clinica.chain;
 
 /**
  * PADRÃO CHAIN OF RESPONSIBILITY — elo de clínico geral (último da cadeia).
- * Padrão atribuído a: Ana Licia | Implementação: Marcela Lima
+ * Padrão atribuído a: Ana Licia
  *
  * Recebe todos os casos que os elos anteriores não trataram.
  */

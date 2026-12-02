@@ -8,15 +8,15 @@ Projeto-base do professor: https://github.com/viniciusjlc/projeto-padroes-compor
 
 ## Divisão de responsabilidades
 
-| Padrão                  | Atribuído a    | Implementação | Pacote                          | Teste                                      |
-|-------------------------|----------------|---------------|---------------------------------|--------------------------------------------|
-| Chain of Responsibility | Ana Licia      | Marcela Lima  | `src/br/edu/clinica/chain/`       | `chain.EncaminhamentoChainTest` (9 testes)       |
-| Interpreter             | Gabriel Barros | Marcela Lima  | `src/br/edu/clinica/interpreter/` | `interpreter.PrescricaoInterpreterTest` (11 testes) |
-| State                   | Marcela Lima   | Marcela Lima  | `src/br/edu/clinica/state/`       | `state.EstadoConsultaTest` (9 testes)            |
-| Template Method         | Pedro Rosa     | Marcela Lima  | `src/br/edu/clinica/template/`    | `template.RelatorioTemplateTest` (5 testes)      |
-| Strategy                | Raul Crespo    | Marcela Lima  | `src/br/edu/clinica/strategy/`    | `strategy.EstrategiaAtendimentoTest` (6 testes)  |
+| Padrão                  | Atribuído a    | Pacote                          | Teste                                      |
+|-------------------------|----------------|---------------------------------|--------------------------------------------|
+| Chain of Responsibility | Ana Licia      | `src/br/edu/clinica/chain/`       | `chain.EncaminhamentoChainTest` (9 testes)       |
+| Interpreter             | Gabriel Barros | `src/br/edu/clinica/interpreter/` | `interpreter.PrescricaoInterpreterTest` (11 testes) |
+| State                   | Marcela Lima   | `src/br/edu/clinica/state/`       | `state.EstadoConsultaTest` (9 testes)            |
+| Template Method         | Pedro Rosa     | `src/br/edu/clinica/template/`    | `template.RelatorioTemplateTest` (5 testes)      |
+| Strategy                | Raul Crespo    | `src/br/edu/clinica/strategy/`    | `strategy.EstrategiaAtendimentoTest` (6 testes)  |
 
-Cada arquivo criado ou alterado traz no cabeçalho o padrão, a quem foi atribuído e quem implementou.
+Cada arquivo criado ou alterado traz no cabeçalho o padrão e a quem foi atribuído.
 
 ## Requisitos
 
@@ -59,7 +59,7 @@ Total esperado: **40 testes aprovados, 0 falhas**.
 ---
 
 ## Chain of Responsibility — Encaminhamento do paciente
-*Atribuído a Ana Licia · implementação: Marcela Lima*
+*Atribuído a Ana Licia*
 
 **Problema:** `EncaminhamentoService.encaminhar` apenas imprimia o paciente. Não havia regra de para onde
 encaminhá-lo, e colocar todas as regras num único `if/else` acoplaria o service a todos os setores.
@@ -87,7 +87,7 @@ Saída esperada no `ClinicaMain`:
 ---
 
 ## Interpreter — Prescrição padronizada
-*Atribuído a Gabriel Barros · implementação: Marcela Lima*
+*Atribuído a Gabriel Barros*
 
 **Problema:** `PrescricaoService.interpretar` só imprimia o texto `"1cp 8/8h por 5d"`; o sistema não extraía
 dose, intervalo e duração nem detectava prescrições mal escritas.
@@ -117,7 +117,7 @@ Saída esperada no `ClinicaMain`:
 ---
 
 ## State — Ciclo de vida da consulta
-*Atribuído a Marcela Lima · implementação: Marcela Lima*
+*Atribuído a Marcela Lima*
 
 **Problema:** o `EstadoConsultaService` controlava o estado da consulta com um `switch` sobre Strings
 (`"AGENDADA"`, `"EM_ATENDIMENTO"`, ...). Qualquer código podia chamar `setEstado("...")` com qualquer valor
@@ -151,7 +151,7 @@ Saída esperada no `ClinicaMain`:
 ---
 
 ## Template Method — Relatórios
-*Atribuído a Pedro Rosa · implementação: Marcela Lima*
+*Atribuído a Pedro Rosa*
 
 **Problema:** `RelatorioService` só imprimia uma mensagem fixa. Cada novo relatório (consulta, receita...)
 repetiria cabeçalho e rodapé e poderia montar as partes em ordem diferente.
@@ -185,7 +185,7 @@ Assinatura: ______________________
 ---
 
 ## Strategy — Modalidades de atendimento
-*Atribuído a Raul Crespo · implementação: Marcela Lima*
+*Atribuído a Raul Crespo*
 
 **Problema:** `EstrategiaAtendimentoService` tinha um método por modalidade (`atenderPresencial`,
 `atenderTelemedicina`, `atenderEmergencia`); quem chamava precisava saber qual método usar, e uma nova

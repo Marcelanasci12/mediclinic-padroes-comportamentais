@@ -4,7 +4,7 @@ import br.edu.clinica.model.Paciente;
 
 /**
  * PADRÃO STRATEGY — interface Strategy.
- * Padrão atribuído a: Raul Crespo | Implementação: Marcela Lima
+ * Padrão atribuído a: Raul Crespo
  *
  * Cada modalidade de atendimento é um algoritmo intercambiável.
  */

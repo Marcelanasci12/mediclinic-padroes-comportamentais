@@ -5,7 +5,7 @@ import java.util.regex.Pattern;
 
 /**
  * PADRÃO INTERPRETER — TerminalExpression do intervalo.
- * Padrão atribuído a: Gabriel Barros | Implementação: Marcela Lima
+ * Padrão atribuído a: Gabriel Barros
  *
  * Reconhece "8/8h", "12/12h", "6/6h". O intervalo precisa dividir 24h.
  */

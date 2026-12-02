@@ -2,7 +2,7 @@ package br.edu.clinica.interpreter;
 
 /**
  * PADRÃO INTERPRETER — erro de sintaxe na prescrição.
- * Padrão atribuído a: Gabriel Barros | Implementação: Marcela Lima
+ * Padrão atribuído a: Gabriel Barros
  */
 public class PrescricaoInvalidaException extends RuntimeException {
 

@@ -4,7 +4,7 @@ import static br.edu.clinica.util.MiniTeste.*;
 
 /**
  * Testes do PADRÃO INTERPRETER.
- * Padrão atribuído a: Gabriel Barros | Implementação: Marcela Lima
+ * Padrão atribuído a: Gabriel Barros
  */
 public class PrescricaoInterpreterTest {
 

@@ -4,7 +4,7 @@ import br.edu.clinica.model.Paciente;
 
 /**
  * PADRÃO CHAIN OF RESPONSIBILITY — requisição que percorre a cadeia.
- * Padrão atribuído a: Ana Licia | Implementação: Marcela Lima
+ * Padrão atribuído a: Ana Licia
  *
  * Reúne o que a triagem informou sobre o paciente:
  *  - urgência de 1 (não urgente) a 5 (emergência);

@@ -2,7 +2,7 @@ package br.edu.clinica.chain;
 
 /**
  * PADRÃO CHAIN OF RESPONSIBILITY — Handler abstrato.
- * Padrão atribuído a: Ana Licia | Implementação: Marcela Lima
+ * Padrão atribuído a: Ana Licia
  *
  * Cada elo decide se trata a solicitação (podeTratar) ou a repassa ao próximo.
  * O algoritmo de repasse fica aqui, uma única vez; as subclasses só dizem

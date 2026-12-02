@@ -2,7 +2,7 @@ package br.edu.clinica.interpreter;
 
 /**
  * PADRÃO INTERPRETER — AbstractExpression.
- * Padrão atribuído a: Gabriel Barros | Implementação: Marcela Lima
+ * Padrão atribuído a: Gabriel Barros
  *
  * Gramática interpretada (texto padronizado de prescrição):
  *   prescricao := dose intervalo duracao

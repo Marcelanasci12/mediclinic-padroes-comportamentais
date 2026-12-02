@@ -4,7 +4,7 @@ import java.util.List;
 
 /**
  * PADRÃO INTERPRETER — NonterminalExpression (regra "prescricao").
- * Padrão atribuído a: Gabriel Barros | Implementação: Marcela Lima
+ * Padrão atribuído a: Gabriel Barros
  *
  * Interpreta a prescrição completa delegando às expressões filhas, em ordem.
  */

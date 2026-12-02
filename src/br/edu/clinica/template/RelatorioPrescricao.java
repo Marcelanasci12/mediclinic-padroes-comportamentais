@@ -8,7 +8,7 @@ import java.util.List;
 
 /**
  * PADRÃO TEMPLATE METHOD — relatório concreto de prescrição (receita).
- * Padrão atribuído a: Pedro Rosa | Implementação: Marcela Lima
+ * Padrão atribuído a: Pedro Rosa
  *
  * Receita precisa da assinatura do médico, então mantém o hook padrão.
  */

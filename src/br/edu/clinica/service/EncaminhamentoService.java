@@ -8,7 +8,7 @@ import br.edu.clinica.chain.SolicitacaoEncaminhamento;
 import br.edu.clinica.model.Paciente;
 
 /**
- * PADRÃO CHAIN OF RESPONSIBILITY — Padrão atribuído a: Ana Licia | Implementação: Marcela Lima
+ * PADRÃO CHAIN OF RESPONSIBILITY — Padrão atribuído a: Ana Licia
  *
  * Monta a cadeia Emergência -> Especialista -> Clínico geral e envia a
  * solicitação ao primeiro elo. O service não sabe quem vai atender.

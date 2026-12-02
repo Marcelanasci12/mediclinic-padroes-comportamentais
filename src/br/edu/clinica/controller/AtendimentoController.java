@@ -32,7 +32,7 @@ public class AtendimentoController {
     }
 
     public void encaminharPaciente(){
-        // PADRÃO CHAIN OF RESPONSIBILITY — Padrão atribuído a: Ana Licia | Implementação: Marcela Lima
+        // PADRÃO CHAIN OF RESPONSIBILITY — Padrão atribuído a: Ana Licia
         view.titulo("Chain of Responsibility — Encaminhamento");
         encaminhamentoService.encaminhar(new SolicitacaoEncaminhamento(new Paciente("Bruno", "111.222.333-44"), 5, null));
         encaminhamentoService.encaminhar(new SolicitacaoEncaminhamento(new Paciente("Carla", "222.333.444-55"), 2, "Cardiologia"));
@@ -75,7 +75,7 @@ public class AtendimentoController {
     }
 
     public void atendimentoComEstrategia(){
-        // PADRÃO STRATEGY — Padrão atribuído a: Raul Crespo | Implementação: Marcela Lima
+        // PADRÃO STRATEGY — Padrão atribuído a: Raul Crespo
         view.titulo("Strategy — Modos de Atendimento");
         var p = new Paciente("Igor","555");
         estrategiaService.atender(p);                                // padrão: presencial

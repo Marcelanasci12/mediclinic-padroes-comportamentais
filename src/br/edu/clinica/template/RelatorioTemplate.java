@@ -5,7 +5,7 @@ import java.util.List;
 
 /**
  * PADRÃO TEMPLATE METHOD — classe abstrata com o esqueleto do relatório.
- * Padrão atribuído a: Pedro Rosa | Implementação: Marcela Lima
+ * Padrão atribuído a: Pedro Rosa
  *
  * gerar() é o método-template: fixa a ordem cabeçalho -> corpo -> rodapé
  * e é final, para que nenhuma subclasse altere essa sequência.

@@ -5,7 +5,7 @@ import java.util.regex.Pattern;
 
 /**
  * PADRÃO INTERPRETER — TerminalExpression da duração.
- * Padrão atribuído a: Gabriel Barros | Implementação: Marcela Lima
+ * Padrão atribuído a: Gabriel Barros
  *
  * Reconhece "por 5d" (recebe o par de tokens "por" e "5d").
  */

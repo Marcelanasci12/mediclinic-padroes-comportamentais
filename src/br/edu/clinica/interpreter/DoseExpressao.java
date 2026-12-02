@@ -5,7 +5,7 @@ import java.util.regex.Pattern;
 
 /**
  * PADRÃO INTERPRETER — TerminalExpression da dose.
- * Padrão atribuído a: Gabriel Barros | Implementação: Marcela Lima
+ * Padrão atribuído a: Gabriel Barros
  *
  * Reconhece "1cp", "10ml", "20gts" (cp = comprimido, ml = mililitro, gts = gotas).
  */

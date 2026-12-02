@@ -2,7 +2,7 @@ package br.edu.clinica.chain;
 
 /**
  * PADRÃO CHAIN OF RESPONSIBILITY — elo de emergência (primeiro da cadeia).
- * Padrão atribuído a: Ana Licia | Implementação: Marcela Lima
+ * Padrão atribuído a: Ana Licia
  *
  * Urgência 4 ou 5 vai direto para o pronto-socorro, mesmo que precise de especialista.
  */

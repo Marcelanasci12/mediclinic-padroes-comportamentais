@@ -7,7 +7,7 @@ import static br.edu.clinica.util.MiniTeste.*;
 
 /**
  * Testes do PADRÃO CHAIN OF RESPONSIBILITY.
- * Padrão atribuído a: Ana Licia | Implementação: Marcela Lima
+ * Padrão atribuído a: Ana Licia
  */
 public class EncaminhamentoChainTest {
 

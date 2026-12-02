@@ -7,7 +7,7 @@ import java.util.List;
 
 /**
  * PADRÃO TEMPLATE METHOD — relatório concreto de consulta.
- * Padrão atribuído a: Pedro Rosa | Implementação: Marcela Lima
+ * Padrão atribuído a: Pedro Rosa
  *
  * Relatório interno de agenda: não exige assinatura (usa o hook).
  */

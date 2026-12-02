@@ -2,7 +2,7 @@ package br.edu.clinica.chain;
 
 /**
  * PADRÃO CHAIN OF RESPONSIBILITY — elo de especialista.
- * Padrão atribuído a: Ana Licia | Implementação: Marcela Lima
+ * Padrão atribuído a: Ana Licia
  *
  * Casos não urgentes com especialidade indicada pela triagem.
  */
